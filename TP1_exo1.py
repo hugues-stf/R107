@@ -13,4 +13,4 @@ print(type(math))
 print(type(anglais))
 print(type(info))
 
-print(f"L étudiant {nom} {prenom} de la promotion {promotion} a une moyenne de {m} ")
+print(f" L étudiant {nom} {prenom} de la promotion {promotion} a une moyenne de {m} ")
