@@ -1,8 +1,14 @@
-x=1
-y=2
-print(f"x={x}")
-print(f"y={y}")
-y=y-x
-x=x+x
-print(f"x={x}")
-print(f"y={y}")
+x = int(input("Entrez x : "))
+y = int(input("Entrez y : "))
+
+print("\nAvant permutation :")
+print("x :", x)
+print("y :", y)
+
+temp = x
+x = y
+y = temp
+
+print("\nAprès permutation :")
+print("x :", x)
+print("y :", y)
