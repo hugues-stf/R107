@@ -1,4 +1,3 @@
-
 x = float(input("Entrez un nombre décimal : "))
 
 if ((not (x < 2)) and (x < 3)) or \
