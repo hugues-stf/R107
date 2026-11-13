@@ -1,18 +1,20 @@
-n = int(input("Entrez un entier n : "))
-choix = input("Choisissez la boucle ('for' ou 'while') : ")
+import random
 
-factorielle = 1
+secret = random.randint(0, 100)
+essai = -1
+compteur = 0
 
-if choix == "for":
-    for i in range(1, n + 1):
-        factorielle *= i
-        print(f"Étape {i} : factorielle = {factorielle}")
+print("Jeu du nombre mystère (entre 0 et 100) !")
 
-elif choix == "while":
-    i = 1
-    while i <= n:
-        factorielle *= i
-        print(f"Étape {i} : factorielle = {factorielle}")
-        i += 1
-else:
-    print("Choix invalide.")
+while essai != secret:
+    essai = int(input("Votre proposition : "))
+    compteur += 1
+
+    if essai < secret:
+        print("C'est plus grand !")
+    elif essai > secret:
+        print("C'est plus petit !")
+    else:
+        print(
+            f"Bravo ! Vous avez trouvé en {compteur} tour(s)."
+        )
