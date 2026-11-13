@@ -11,6 +11,7 @@ tab[3] = "Ah!"  # Modification du 4ème élément ("Oh!" devient "Ah!")
 for i in range(len(tab)):
     print(tab[i])
 
+
 # Boucle while équivalente
 i = 0
 while i < len(tab):
