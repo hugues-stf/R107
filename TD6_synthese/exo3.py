@@ -21,5 +21,16 @@ print(f"nb de 1 : {liste.count(1)}")
 print(f"nb de 4 : {liste.count(4)}")
 print(f"nb de 2 : {liste.count(2)}")
 
+print =[10,20,30]
+liste.append(40)
+print(liste)
+liste.extend([50,60])
+print(liste)
+liste.insert(2, 25)
+print(liste)
+
+liste= [10,20,30,40,50,60]
+
+
 
 
